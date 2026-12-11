@@ -1,0 +1,27 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.make
+
+# binaries
+latency_bench
+latency_bench_san
+
+results/*.json
+results/*.csv
+results/*.png
+!results/.gitkeep
+
+__pycache__/
+*.pyc
+.venv/
+
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
